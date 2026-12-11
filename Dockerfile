@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1.7
 
 # Base images are pinned by digest. Dependabot (docker ecosystem) keeps them current.
-ARG GO_IMAGE=golang:1.27.3@sha256:e519d3b0a5b285e5aa53ab9eef02bc6bbb9cb04608389b743a136a9ce75f0d1e
+ARG GO_IMAGE=golang:1.27.5@sha256:136941523eae697a27517a6ecc060bdb3638096779dc6159a0760eb4f784a0cd
 ARG RUNTIME_IMAGE=gcr.io/distroless/static:nonroot@sha256:25ac8f0c3b2334a9eb05452266bd4697864a8c8ef0ef71e5e6480d7f92868329
 
 # ---------------------------------------------------------------------------
